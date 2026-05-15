@@ -1,0 +1,15 @@
+name: openarmx_rl
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy
+      - mujoco
+      - torch
+      - Pillow
+      - opencv-python
+      - robosuite==1.5.2

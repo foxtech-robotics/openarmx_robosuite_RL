@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="openarmx">
+  <compiler angle="radian" />
+  <asset>
+    <mesh name="body_link0_symp" file="mujoco_meshes/body_link0_symp.stl" scale="0.001 0.001 0.001" />
+    <mesh name="link0_symp" file="mujoco_meshes/link0_symp.stl" />
+    <mesh name="link1_symp" file="mujoco_meshes/link1_symp.stl" />
+    <mesh name="link2_symp" file="mujoco_meshes/link2_symp.stl" />
+    <mesh name="link3_symp" file="mujoco_meshes/link3_symp.stl" />
+    <mesh name="link4_symp" file="mujoco_meshes/link4_symp.stl" />
+    <mesh name="link5_symp" file="mujoco_meshes/link5_symp.stl" />
+    <mesh name="link6_symp" file="mujoco_meshes/link6_symp.stl" />
+    <mesh name="link7_symp" file="mujoco_meshes/link7_symp.stl" />
+    <mesh name="hand" file="mujoco_meshes/hand.stl" scale="0.001 0.001 0.001" />
+    <mesh name="finger" file="mujoco_meshes/finger.stl" scale="0.001 0.001 0.001" />
+    <mesh name="body_link0_vis" file="mujoco_meshes/body_link0.obj" scale="0.001 0.001 0.001" />
+    <mesh name="link0_vis" file="mujoco_meshes/link0.obj" />
+    <mesh name="link1_vis" file="mujoco_meshes/link1.obj" />
+    <mesh name="link2_vis" file="mujoco_meshes/link2.obj" />
+    <mesh name="link3_vis" file="mujoco_meshes/link3.obj" />
+    <mesh name="link4_vis" file="mujoco_meshes/link4.obj" />
+    <mesh name="link5_vis" file="mujoco_meshes/link5.obj" />
+    <mesh name="link6_vis" file="mujoco_meshes/link6.obj" />
+    <mesh name="link7_vis" file="mujoco_meshes/link7.obj" />
+    <mesh name="hand_vis" file="mujoco_meshes/hand.obj" scale="0.001 0.001 0.001" />
+    <mesh name="finger_vis" file="mujoco_meshes/finger.obj" scale="0.001 0.001 0.001" />
+  </asset>
+  <worldbody>
+    <body name="openarmx_base" pos="0 0 0">
+      <camera mode="fixed" name="robotview" pos="1.4 0 1.0" quat="0.653 0.271 0.271 0.653" fovy="70" />
+      <site name="right_center" pos="0 -0.089 0.66" size="0.01" rgba="1 0.3 0.3 1" group="2" />
+      <site name="left_center" pos="0 0.089 0.66" size="0.01" rgba="0.3 0.3 1 1" group="2" />
+      <geom name="openarmx_body_link0_collision" pos="0 0 -0.035" quat="1 0 0 0" type="mesh" mesh="body_link0_symp" />
+      <geom name="openarmx_left_link0_collision" pos="0 0.031 0.66" quat="0.707105 -0.707108 0 0" type="mesh" mesh="link0_symp" />
+      <geom name="openarmx_right_link0_collision" pos="0 -0.031 0.66" quat="0.707105 0.707108 0 0" type="mesh" mesh="link0_symp" />
+      <body name="openarmx_left_link1" pos="0 0.089 0.66" quat="0.707105 -0.707108 0 0">
+        <inertial pos="0.004452 2.5e-05 0.073323" quat="0.999503 0.000644393 -0.0315003 0.00114209" mass="1.68876" diaginertia="0.00346919 0.002551 0.00190982" />
+        <joint name="openarmx_left_joint1" pos="0 0 0" axis="0 0 1" range="-3.3444 0.905604" actuatorfrcrange="-120 120" />
+        <geom name="openarmx_left_link1_collision" type="mesh" mesh="link1_symp" />
+        <body name="openarmx_left_link2" pos="-0.0205 0 0.081" quat="0.707105 -0.707108 0 0">
+          <inertial pos="-0.003787 -0.000221 0.04901" quat="0.986716 -0.00145381 -0.161354 -0.0188355" mass="0.396704" diaginertia="0.000891196 0.000821946 0.000327857" />
+          <joint name="openarmx_left_joint2" pos="0 0 0" axis="-1 0 0" range="-3.2708 0.129204" actuatorfrcrange="-120 120" />
+          <geom name="openarmx_left_link2_collision" type="mesh" mesh="link2_symp" />
+          <body name="openarmx_left_link3" pos="0.02 0 0.099">
+            <inertial pos="-0.000828 -0.000236 0.083336" quat="0.946133 0.00530809 0.00424656 -0.323707" mass="2.49278" diaginertia="0.0103641 0.0103322 0.00300164" />
+            <joint name="openarmx_left_joint3" pos="0 0 0" axis="0 0 1" range="-1.57 1.57" actuatorfrcrange="-60 60" />
+            <geom name="openarmx_left_link3_collision" type="mesh" mesh="link3_symp" />
+            <body name="openarmx_left_link4" pos="0 0.031002 0.14181">
+              <inertial pos="-0.002591 -0.030135 0.07147" quat="0.999683 -0.0233783 -0.00922341 -0.00115143" mass="0.779755" diaginertia="0.00201543 0.00162187 0.000765704" />
+              <joint name="openarmx_left_joint4" pos="0 0 0" axis="0 1 0" range="0 1.8" actuatorfrcrange="-60 60" />
+              <geom name="openarmx_left_link4_collision" type="mesh" mesh="link4_symp" />
+              <body name="openarmx_left_link5" pos="0 -0.0309 0.126">
+                <inertial pos="-0.002256 -0.000305 0.0533" quat="0.714458 -0.0122081 -0.0110113 0.699485" mass="0.687255" diaginertia="0.00106611 0.000831256 0.000495637" />
+                <joint name="openarmx_left_joint5" pos="0 0 0" axis="0 0 1" range="-1.5 1.5" actuatorfrcrange="-14 14" />
+                <geom name="openarmx_left_link5_collision" type="mesh" mesh="link5_symp" />
+                <body name="openarmx_left_link6" pos="0.037426 0 0.131">
+                  <inertial pos="-0.03564 0.005114 -0.003582" quat="0.945265 0.038546 0.187709 -0.26411" mass="0.384836" diaginertia="0.000317632 0.000265263 0.000212105" />
+                  <joint name="openarmx_left_joint6" pos="0 0 0" axis="1 0 0" range="-0.75 0.75" actuatorfrcrange="-14 14" />
+                  <geom name="openarmx_left_link6_collision" type="mesh" mesh="link6_symp" />
+                  <body name="openarmx_left_link7" pos="-0.0375 0 0">
+                    <inertial pos="0.000153865 -0.0365798 0.0698705" quat="0.471362 0.881718 -0.0189266 0.00575458" mass="0.974972" diaginertia="0.00476254 0.00404439 0.000991057" />
+                    <joint name="openarmx_left_joint7" pos="0 0 0" axis="0 -1 0" range="-1.4 1.4" actuatorfrcrange="-14 14" />
+                    <geom name="openarmx_left_link7_collision" type="mesh" mesh="link7_symp" />
+                    <geom name="openarmx_left_hand_collision" pos="0 0 -0.5584" quat="1 0 0 0" type="mesh" mesh="hand" />
+                    <body name="openarmx_left_right_finger" pos="0 -0.006 0.1151">
+                      <inertial pos="0.0064528 -0.01702 0.0219685" mass="0.0360255" diaginertia="2.375e-06 2.375e-06 7.5e-07" />
+                      <joint name="openarmx_left_finger_joint1" pos="0 0 0" axis="0 -1 0" type="slide" range="0 0.044" actuatorfrcrange="-333 333" />
+                      <geom name="openarmx_left_right_finger_collision" pos="0 0.05 -0.673001" quat="1.32679e-06 0 0 1" type="mesh" mesh="finger" />
+                      <geom name="openarmx_left_right_finger_collision_visual" pos="0 0.05 -0.673001" quat="1.32679e-06 0 0 1" type="mesh" mesh="finger_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                    </body>
+                    <body name="openarmx_left_left_finger" pos="0 0.006 0.1151">
+                      <inertial pos="0.0064528 0.01702 0.0219685" mass="0.0360255" diaginertia="2.375e-06 2.375e-06 7.5e-07" />
+                      <joint name="openarmx_left_finger_joint2" pos="0 0 0" axis="0 1 0" type="slide" range="0 0.044" actuatorfrcrange="-333 333" />
+                      <geom name="openarmx_left_left_finger_collision" pos="0 -0.05 -0.673001" quat="1 0 0 0" type="mesh" mesh="finger" />
+                      <geom name="openarmx_left_left_finger_collision_visual" pos="0 -0.05 -0.673001" quat="1 0 0 0" type="mesh" mesh="finger_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                    </body>
+                    <geom name="openarmx_left_link7_collision_visual" type="mesh" mesh="link7_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                    <geom name="openarmx_left_hand_collision_visual" pos="0 0 -0.5584" quat="1 0 0 0" type="mesh" mesh="hand_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                    <body name="openarmx_left_hand_tcp" pos="0 0 0.08">
+                      <site name="openarmx_left_tcp_site" pos="0 0 0" size="0.01" rgba="0 1 0 0.6" group="2" />
+                    </body>
+                  </body>
+                  <geom name="openarmx_left_link6_collision_visual" type="mesh" mesh="link6_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                </body>
+                <geom name="openarmx_left_link5_collision_visual" type="mesh" mesh="link5_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+              </body>
+              <geom name="openarmx_left_link4_collision_visual" type="mesh" mesh="link4_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+            </body>
+            <geom name="openarmx_left_link3_collision_visual" type="mesh" mesh="link3_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+          </body>
+          <geom name="openarmx_left_link2_collision_visual" type="mesh" mesh="link2_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+        </body>
+        <geom name="openarmx_left_link1_collision_visual" type="mesh" mesh="link1_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+      </body>
+      <body name="openarmx_right_link1" pos="0 -0.089 0.66" quat="0.707105 0.707108 0 0">
+        <inertial pos="0.004452 -2.5e-05 0.073323" quat="0.999503 0.000644393 -0.0315003 0.00114209" mass="1.68876" diaginertia="0.00346919 0.002551 0.00190982" />
+        <joint name="openarmx_right_joint1" pos="0 0 0" axis="0 0 1" range="-1.25 3" actuatorfrcrange="-120 120" />
+        <geom name="openarmx_right_link1_collision" type="mesh" mesh="link1_symp" />
+        <body name="openarmx_right_link2" pos="-0.0205 0 0.081" quat="0.707105 0.707108 0 0">
+          <inertial pos="-0.003787 0.000221 0.04901" quat="0.986716 -0.00145381 -0.161354 -0.0188355" mass="0.396704" diaginertia="0.000891196 0.000821946 0.000327857" />
+          <joint name="openarmx_right_joint2" pos="0 0 0" axis="-1 0 0" range="-0.129204 3.2708" actuatorfrcrange="-120 120" />
+          <geom name="openarmx_right_link2_collision" type="mesh" mesh="link2_symp" />
+          <body name="openarmx_right_link3" pos="0.02 0 0.099">
+            <inertial pos="-0.000828 0.000236 0.083336" quat="0.946133 0.00530809 0.00424656 -0.323707" mass="2.49278" diaginertia="0.0103641 0.0103322 0.00300164" />
+            <joint name="openarmx_right_joint3" pos="0 0 0" axis="0 0 1" range="-1.57 1.57" actuatorfrcrange="-60 60" />
+            <geom name="openarmx_right_link3_collision" type="mesh" mesh="link3_symp" />
+            <body name="openarmx_right_link4" pos="0 0.031002 0.14181">
+              <inertial pos="-0.002591 -0.030135 0.07147" quat="0.999683 -0.0233783 -0.00922341 -0.00115143" mass="0.779755" diaginertia="0.00201543 0.00162187 0.000765704" />
+              <joint name="openarmx_right_joint4" pos="0 0 0" axis="0 1 0" range="0 1.8" actuatorfrcrange="-60 60" />
+              <geom name="openarmx_right_link4_collision" type="mesh" mesh="link4_symp" />
+              <body name="openarmx_right_link5" pos="0 -0.0309 0.126">
+                <inertial pos="-0.002256 0.000305 0.0533" quat="0.714458 -0.0122081 -0.0110113 0.699485" mass="0.687255" diaginertia="0.00106611 0.000831256 0.000495637" />
+                <joint name="openarmx_right_joint5" pos="0 0 0" axis="0 0 1" range="-1.5 1.5" actuatorfrcrange="-14 14" />
+                <geom name="openarmx_right_link5_collision" type="mesh" mesh="link5_symp" />
+                <body name="openarmx_right_link6" pos="0.037426 0 0.131">
+                  <inertial pos="-0.03564 -0.005114 -0.003582" quat="0.945265 0.038546 0.187709 -0.26411" mass="0.384836" diaginertia="0.000317632 0.000265263 0.000212105" />
+                  <joint name="openarmx_right_joint6" pos="0 0 0" axis="1 0 0" range="-0.75 0.75" actuatorfrcrange="-14 14" />
+                  <geom name="openarmx_right_link6_collision" type="mesh" mesh="link6_symp" />
+                  <body name="openarmx_right_link7" pos="-0.0375 0 0">
+                    <inertial pos="0.000153865 -0.0338517 0.0698705" quat="0.480064 0.877024 -0.0182521 0.00578127" mass="0.974972" diaginertia="0.00494981 0.00422951 0.000993346" />
+                    <joint name="openarmx_right_joint7" pos="0 0 0" axis="0 1 0" range="-1.4 1.4" actuatorfrcrange="-14 14" />
+                    <geom name="openarmx_right_link7_collision" type="mesh" mesh="link7_symp" />
+                    <geom name="openarmx_right_hand_collision" pos="0 0 -0.5584" quat="1 0 0 0" type="mesh" mesh="hand" />
+                    <body name="openarmx_right_right_finger" pos="0 -0.006 0.1151">
+                      <inertial pos="0.0064528 -0.01702 0.0219685" mass="0.0360255" diaginertia="2.375e-06 2.375e-06 7.5e-07" />
+                      <joint name="openarmx_right_finger_joint1" pos="0 0 0" axis="0 -1 0" type="slide" range="0 0.044" actuatorfrcrange="-333 333" />
+                      <geom name="openarmx_right_right_finger_collision" pos="0 0.05 -0.673001" quat="1.32679e-06 0 0 1" type="mesh" mesh="finger" />
+                      <geom name="openarmx_right_right_finger_collision_visual" pos="0 0.05 -0.673001" quat="1.32679e-06 0 0 1" type="mesh" mesh="finger_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                    </body>
+                    <body name="openarmx_right_left_finger" pos="0 0.006 0.1151">
+                      <inertial pos="0.0064528 0.01702 0.0219685" mass="0.0360255" diaginertia="2.375e-06 2.375e-06 7.5e-07" />
+                      <joint name="openarmx_right_finger_joint2" pos="0 0 0" axis="0 1 0" type="slide" range="0 0.044" actuatorfrcrange="-333 333" />
+                      <geom name="openarmx_right_left_finger_collision" pos="0 -0.05 -0.673001" quat="1 0 0 0" type="mesh" mesh="finger" />
+                      <geom name="openarmx_right_left_finger_collision_visual" pos="0 -0.05 -0.673001" quat="1 0 0 0" type="mesh" mesh="finger_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                    </body>
+                    <geom name="openarmx_right_link7_collision_visual" type="mesh" mesh="link7_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                    <geom name="openarmx_right_hand_collision_visual" pos="0 0 -0.5584" quat="1 0 0 0" type="mesh" mesh="hand_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                    <body name="openarmx_right_hand_tcp" pos="0 0 0.08">
+                      <site name="openarmx_right_tcp_site" pos="0 0 0" size="0.01" rgba="0 1 0 0.6" group="2" />
+                    </body>
+                  </body>
+                  <geom name="openarmx_right_link6_collision_visual" type="mesh" mesh="link6_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+                </body>
+                <geom name="openarmx_right_link5_collision_visual" type="mesh" mesh="link5_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+              </body>
+              <geom name="openarmx_right_link4_collision_visual" type="mesh" mesh="link4_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+            </body>
+            <geom name="openarmx_right_link3_collision_visual" type="mesh" mesh="link3_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+          </body>
+          <geom name="openarmx_right_link2_collision_visual" type="mesh" mesh="link2_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+        </body>
+        <geom name="openarmx_right_link1_collision_visual" type="mesh" mesh="link1_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+      </body>
+      <geom name="openarmx_body_link0_collision_visual" pos="0 0 -0.035" quat="1 0 0 0" type="mesh" mesh="body_link0_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+      <geom name="openarmx_left_link0_collision_visual" pos="0 0.031 0.66" quat="0.707105 -0.707108 0 0" type="mesh" mesh="link0_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+      <geom name="openarmx_right_link0_collision_visual" pos="0 -0.031 0.66" quat="0.707105 0.707108 0 0" type="mesh" mesh="link0_vis" group="1" contype="0" conaffinity="0" rgba="0.75 0.75 0.75 1" />
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="openarmx_left_joint1_motor" joint="openarmx_left_joint1" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_left_joint2_motor" joint="openarmx_left_joint2" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_left_joint3_motor" joint="openarmx_left_joint3" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_left_joint4_motor" joint="openarmx_left_joint4" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_left_joint5_motor" joint="openarmx_left_joint5" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_left_joint6_motor" joint="openarmx_left_joint6" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_left_joint7_motor" joint="openarmx_left_joint7" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_right_joint1_motor" joint="openarmx_right_joint1" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_right_joint2_motor" joint="openarmx_right_joint2" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_right_joint3_motor" joint="openarmx_right_joint3" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_right_joint4_motor" joint="openarmx_right_joint4" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_right_joint5_motor" joint="openarmx_right_joint5" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_right_joint6_motor" joint="openarmx_right_joint6" ctrllimited="true" ctrlrange="-200 200" />
+    <motor name="openarmx_right_joint7_motor" joint="openarmx_right_joint7" ctrllimited="true" ctrlrange="-200 200" />
+  </actuator>
+</mujoco>
