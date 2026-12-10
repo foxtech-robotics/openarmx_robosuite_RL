@@ -299,7 +299,6 @@ No. The stable demonstration is a visual-assisted centered grasp policy. Pure-ph
 
 - **Yao Wenhao** (姚文昊)
 - Company: Chengdu Changshu Robot Co., Ltd.
-- Website: https://openarmx.com/
 
 ## 🏷️ Version
 
@@ -319,7 +318,7 @@ For details, see [LICENSE_CN.md](LICENSE) or visit: http://creativecommons.org/l
 ### FOXTECH
 | Contact | Information |
 |---------|------|
-| 📧 Email | 844219958@qq.com |
-| 📱 Phone / WeChat | +86‑15222800625 |
-| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
-| 👤 Contact Person | Mr. Zhang |
+| 📧 Email | support1@foxtechrobot.com |
+| 📱 Phone / WhatsApp | +86 186 9812 6104 |
+| 📍 Address | No.1 Plant, HIGHLAND Industrial Park, No.35 Cai Zhi Road, Xuefu Industrial Zone, Xiqing District, Tianjin,China. |
+| 👤 Contact Person | Anni Zhang |
